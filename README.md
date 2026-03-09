@@ -128,4 +128,5 @@ SAÍDA FINAL: Representação Contínua Densa Z
 
 ## Nota de crédito
 
-Claude (Anthropic) foi consultado para tirar dúvidas de sintaxe NumPy (broadcasting, `np.transpose`, `keepdims`).
+Claude (Anthropic) foi consultado para tirar dúvidas de sintaxe NumPy (broadcasting, `np.transpose`, `keepdims`). README criado pelo Claude, revisado por Ingrid.
+
